@@ -8,7 +8,7 @@ git add .
 
 github →　new repository →　URL https://github.com/todatomohide/github_mgt.git
 
-## 画面の下に下記のコマンドが表示される
+## 画面の下記のコマンドが表示される
 ## 新規リポジトリ
 create a new repository on the command line
 echo "# github_mgt" >> README.md
